@@ -1,0 +1,17 @@
+# NextHuman
+
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
+>
+> [Kaynak tanım](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextHuman/README.tr.md) · [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHuman)
+
+NextHuman, NextAI'ın sağlayıcıdan bağımsız teknik altyapısından ayrı, insan merkezli yapay zekâ mimarisi ve değerlendirme çalışma alanıdır. İnsan onuru, irade, haklar, erişilebilirlik, kanıtlanmış insan yararı, zararlar, belirsizlik ve yetkin insan incelemesini önceler. NextHumanAI uzmanlaşmış insan yararı değerlendirme araştırması olarak korunur; kesin ilişki incelemeye tabidir. Depo açılması model, servis, uygulama, canlıya geçiş veya sonuç doğuran otomatik karar yetkisi vermez.
+
+- **Bağımsız ürün deposu:** [NextHuman](https://github.com/human-centered-computing/nexthuman)
+- [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHuman)
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHumanAI)
+- [NextAI](https://github.com/human-centered-computing/nextai)
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
+
+Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
