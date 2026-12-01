@@ -1,0 +1,19 @@
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${SERVER_PORT:8209}
+
+spring:
+  application:
+    name: nexthuman-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+nexthuman:
+  llm:
+    url: ${NEXTHUMAN_LLM_URL:}
+    model: ${NEXTHUMAN_LLM_MODEL:qwen3-8b-q4_k_m}
+    api-key: ${NEXTHUMAN_LLM_API_KEY:}
