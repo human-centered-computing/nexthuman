@@ -1,14 +1,14 @@
 # Multi-stage build for NextHuman NH-P02 local oversight pilot.
 # Base images are pinned by immutable manifest digest matching NextDeveloper.
 
-FROM maven:3.9.9-eclipse-temurin-21-noble@sha256:2fa8b35172589aafa259fe953f4829859169bb0516f28f2b5a027c7c52017bee AS build
+FROM maven:3.10.2-eclipse-temurin-25-noble@sha256:683ef25a79a554853a86074418a2c9873edf9feebfca6d305baaddce3f22d42a AS build
 WORKDIR /workspace
 COPY pom.xml ./
 RUN mvn -B -q dependency:go-offline
 COPY src src
 RUN mvn -B test package
 
-FROM eclipse-temurin:21-jre-noble@sha256:5112224de7021c323cbd1ba750c49c4366525aaa91d0b24ce8fe8708f78e4600 AS runtime
+FROM eclipse-temurin:25.0.5.1_2-jre-noble@sha256:22979b66470fe2b26bfe2716793388ddcc131cc6965772f1d0383c8154138fdd AS runtime
 RUN groupadd --gid 10002 nexthuman && \
     useradd --uid 10002 --gid 10002 --create-home --shell /usr/sbin/nologin nexthuman && \
     apt-get update && apt-get install -y --no-install-recommends curl && \
