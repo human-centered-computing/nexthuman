@@ -1,6 +1,6 @@
 # NextHuman
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 > Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
 >
@@ -15,3 +15,9 @@ NextHuman ist ein eigenständiger Arbeitsbereich für menschenzentrierte KI-Arch
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
 
 Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
+
+## Verwandte Arbeiten · NextHuman / NextHumanAI / NextAI
+
+NextHuman beschreibt die Zusammenarbeit von Mensch und KI und die Bewertung tatsächlicher Auswirkungen auf Menschen.
+
+[Analyse](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.de.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.de.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.de.md) · [Next Agora: Kriterien für die Zusammenarbeit](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.de.md)

@@ -1,6 +1,6 @@
 # NextHuman
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 > تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
 >
@@ -15,3 +15,9 @@ NextHuman مساحة عمل مستقلة لبنية الذكاء الاصطنا�
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
 
 تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
+
+## أعمال ذات صلة · NextHuman / NextHumanAI / NextAI
+
+يحدد NextHuman طريقة تعاون الإنسان والذكاء الاصطناعي وكيفية تقييم الأثر الفعلي في الناس.
+
+[التحليل](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.ar.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ar.md) · [Next Agora: معايير التعاون](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ar.md)
