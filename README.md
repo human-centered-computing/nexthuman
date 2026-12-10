@@ -15,3 +15,7 @@ NextHuman is an independent human-centered AI architecture and evaluation worksp
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
 
 This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
+
+## NextHuman collaboration criteria
+
+**How should people and AI work together while keeping people at the center?** NextHuman evaluates the partnership, including human roles, decisions and actual human outcomes. NextHumanAI is the specialized AI design that supports the partnership. [Working and evaluation criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md).
