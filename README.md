@@ -2,9 +2,22 @@
 
 **NextLife module.**
 
+**Read in:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextHuman: Collaboration and evaluation framework](assets/module-cover.webp)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+## Role in NextLife
+
+Defines human–AI collaboration and its evaluation criteria.
+
+## Related modules
+
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · Specialized support built on NextAI; it organizes evidence and flags gaps or contradictions. It does not decide.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.md) · Authorized people set ethical rules and decide project approvals within their mandate. NextApproval records their decisions.
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · Documents ethical rules and safeguards set by authorized people.
+- [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.md) · Open place to debate, test and improve ideas before planning.
+
+## Existing documentation
 
 > This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
 >
