@@ -1,5 +1,7 @@
 # NextHuman
 
+![NextHuman: İş birliği ve değerlendirme çerçevesi](assets/module-cover.webp)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
@@ -15,6 +17,12 @@ NextHuman, NextAI'ın sağlayıcıdan bağımsız teknik altyapısından ayrı, 
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
 
 Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
+
+## NextLife içindeki konumu
+
+![İş birliği ve değerlendirme çerçevesi. İnsana fayda nasıl ölçülür?](assets/module-relationships.tr.svg)
+
+*Tasarım ilişkileri · Çalışan entegrasyon iddiası değildir.*
 
 ## İlgili çalışmalar · NextHuman / NextHumanAI / NextAI
 

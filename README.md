@@ -1,5 +1,7 @@
 # NextHuman
 
+![NextHuman: Collaboration and evaluation framework](assets/module-cover.webp)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 > This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
@@ -15,6 +17,12 @@ NextHuman is an independent human-centered AI architecture and evaluation worksp
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
 
 This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
+
+## Place in NextLife
+
+![Collaboration and evaluation framework. How do we measure benefit to people?](assets/module-relationships.en.svg)
+
+*Design relationships · Not evidence of live integration.*
 
 ## Related work · NextHuman / NextHumanAI / NextAI
 

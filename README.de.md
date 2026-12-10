@@ -1,5 +1,7 @@
 # NextHuman
 
+![NextHuman: Rahmen für Zusammenarbeit und Bewertung](assets/module-cover.webp)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 > Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
@@ -15,6 +17,12 @@ NextHuman ist ein eigenständiger Arbeitsbereich für menschenzentrierte KI-Arch
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
 
 Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
+
+## Rolle in NextLife
+
+![Rahmen für Zusammenarbeit und Bewertung. Wie messen wir den Nutzen für Menschen?](assets/module-relationships.de.svg)
+
+*Vorgesehene Beziehungen · Kein Nachweis einer laufenden Integration.*
 
 ## Verwandte Arbeiten · NextHuman / NextHumanAI / NextAI
 
