@@ -16,6 +16,8 @@ NextHuman, NextAI'ın sağlayıcıdan bağımsız teknik altyapısından ayrı, 
 
 Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
 
-## NextHuman ortaklık ölçütleri
+## İlgili çalışmalar · NextHuman / NextHumanAI / NextAI
 
-**İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?** Ölçütler NextHuman’a aittir; modelin yanı sıra insan rollerini, kararları ve insana etkisini de değerlendirir. NextHumanAI bu ortaklığa destek veren tasarımdır. [Çalışma ve değerlendirme tablosu](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md).
+İnsan ve yapay zekâ ortaklığının çalışma ve değerlendirme çerçevesidir.
+
+[NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.tr.md) · [Analiz](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.tr.md) · [Next Agora: İş birliği ölçütleri](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md)
