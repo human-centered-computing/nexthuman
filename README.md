@@ -1,5 +1,7 @@
 # NextHuman
 
+**NextLife module.**
+
 ![NextHuman: Collaboration and evaluation framework](assets/module-cover.webp)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
@@ -28,4 +30,4 @@ This private repository is initialized from the Framework specification. Impleme
 
 NextHuman defines how people and AI work together and how actual human outcomes are evaluated.
 
-[Analysis](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md) · [Next Agora: Collaboration criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md)
+[Analysis](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md) · [NextAgora: Collaboration criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md)

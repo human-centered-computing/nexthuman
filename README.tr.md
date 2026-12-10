@@ -1,5 +1,7 @@
 # NextHuman
 
+**NextLife modülü.**
+
 ![NextHuman: İş birliği ve değerlendirme çerçevesi](assets/module-cover.webp)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
@@ -28,4 +30,4 @@ Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm v
 
 NextHuman, insan ve yapay zekânın nasıl birlikte çalışacağını ve insana etkisinin nasıl değerlendirileceğini tanımlar.
 
-[Analiz](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.tr.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.tr.md) · [Next Agora: İş birliği ölçütleri](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md)
+[Analiz](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.tr.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.tr.md) · [NextAgora: İş birliği ölçütleri](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md)
