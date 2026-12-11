@@ -16,7 +16,7 @@
 
 ## الوحدات ذات الصلة
 
-- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · دعم متخصص مبني على NextAI ينظم الأدلة وينبّه إلى الثغرات أو التناقضات. لا يتخذ القرارات.
+- [NextHumanAI](https://github.com/human-centered-computing/nexthumanai#readme) · تعليمات عمل مستقلة عن مزوّد الذكاء الاصطناعي. تنظّم الأدلة وتوضح الثغرات أو التناقضات، ولا تتخذ القرارات. الدليل بالإنجليزية.
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.ar.md) · يضع أشخاص مخوّلون القواعد الأخلاقية ويبتّون في الموافقة على المشاريع ضمن نطاق صلاحياتهم، ويسجل NextApproval قراراتهم.
 - [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.ar.md) · يوثّق القواعد الأخلاقية وتدابير الحماية التي يحددها أشخاص مخوّلون.
 - [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.ar.md) · مساحة مفتوحة لمناقشة الأفكار واختبارها وتحسينها قبل التخطيط.
@@ -27,11 +27,11 @@
 >
 > [المواصفات المصدرية](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextHuman/README.ar.md) · [التخطيط والتحليل](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHuman)
 
-NextHuman مساحة عمل مستقلة لبنية الذكاء الاصطناعي المتمحور حول الإنسان وتقييمه، منفصلة عن البنية التقنية المحايدة لمزودي NextAI. وتُعطي الأولوية للكرامة والقدرة على الاختيار والحقوق وإمكانية الوصول والأدلة على المنفعة البشرية والأضرار وعدم اليقين والمراجعة البشرية المؤهلة. ويظل NextHumanAI بحثًا متخصصًا في تقييم المنفعة؛ وتخضع العلاقة الدقيقة للمراجعة. لا يجيز إنشاء المستودع نموذجًا أو خدمةً أو تنفيذًا أو نشرًا أو سلطة قرارات آلية ذات عواقب.
+NextHuman مساحة عمل مستقلة لبنية الذكاء الاصطناعي المتمحور حول الإنسان وتقييمه، منفصلة عن البنية التقنية المحايدة لمزودي NextAI. وتُعطي الأولوية للكرامة والقدرة على الاختيار والحقوق وإمكانية الوصول والأدلة على المنفعة البشرية والأضرار وعدم اليقين والمراجعة البشرية المؤهلة. ويوثّق NextHumanAI طريقة تقديم الدعم دون نقل سلطة القرار إلى الذكاء الاصطناعي. لا يجيز إنشاء المستودع نموذجًا أو خدمةً أو تنفيذًا أو نشرًا أو سلطة قرارات آلية ذات عواقب.
 
 - **مستودع المنتج المستقل:** [NextHuman](https://github.com/human-centered-computing/nexthuman)
 - [التخطيط والتحليل](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHuman)
-- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHumanAI)
+- [NextHumanAI](https://github.com/human-centered-computing/nexthumanai#readme)
 - [NextAI](https://github.com/human-centered-computing/nextai)
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
 
@@ -41,4 +41,4 @@ NextHuman مساحة عمل مستقلة لبنية الذكاء الاصطنا�
 
 يحدد NextHuman طريقة تعاون الإنسان والذكاء الاصطناعي وكيفية تقييم الأثر الفعلي في الناس.
 
-[التحليل](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.ar.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ar.md) · [Next Agora: معايير التعاون](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ar.md)
+[التحليل](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.ar.md) · [NextHumanAI](https://github.com/human-centered-computing/nexthumanai#readme) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ar.md) · [Next Agora: معايير التعاون](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ar.md)

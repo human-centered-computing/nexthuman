@@ -1,46 +1,38 @@
 # NextHuman
 
-**NextLife-Modul.**
-
-**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![NextHuman: Rahmen für Zusammenarbeit und Bewertung](assets/module-cover.webp)
 
-## Rolle in NextLife
+**NextHuman legt fest, wie Menschen und KI zusammenarbeiten und woran sich der tatsächliche Nutzen für Menschen erkennen lässt.** Bewertet wird die Zusammenarbeit, nicht nur das Modell. Menschen fragen nach und entscheiden; KI legt Belege, Grenzen und Alternativen offen.
 
-Legt die Kriterien für die Zusammenarbeit zwischen Mensch und KI und für deren Bewertung fest.
+## Was wir bewerten
 
-## Zugehörige Module
+- **Rechte und Selbstbestimmung:** Geht die Aufgabe von einem menschlichen Bedarf aus? Werden nur notwendige Daten verwendet? Können Betroffene das Ergebnis hinterfragen oder ablehnen?
+- **Nachvollziehbare Belege und Befugnisse:** Kann eine unabhängige Person Quellen, Handlungen, Grenzen und die konkrete Entscheidung prüfen?
+- **Auswirkungen auf Menschen:** Wer profitiert, wer trägt zusätzliche Lasten, und was hat sich verändert? Die Zahl der Vorgänge belegt keinen Nutzen.
+- **Lernen und Selbstständigkeit:** Kann die Person nach der Zusammenarbeit ein neues Beispiel ohne KI lösen?
 
-- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.de.md) · Spezialisierte Unterstützung auf Basis von NextAI. Sie ordnet Nachweise, weist auf Lücken oder Widersprüche hin und trifft keine Entscheidungen.
-- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.de.md) · Befugte Menschen legen ethische Regeln fest und entscheiden im Rahmen ihres Mandats über Projektfreigaben. NextApproval dokumentiert die Entscheidungen.
-- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) · Dokumentiert die von befugten Personen festgelegten ethischen Regeln und Schutzmaßnahmen.
-- [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.de.md) · Offener Raum, um Ideen vor der Planung zu diskutieren, zu prüfen und zu verbessern.
+[Die 13 Kriterien mit Nachweistabelle in NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.de.md)
 
-## Vorhandene Dokumentation
+## Anwendung des Rahmens
 
-> Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
->
-> [Quellspezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextHuman/README.de.md) · [Planung und Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHuman)
+1. Vor Beginn den Bedarf, die betroffenen Personen, Risiken und Erfolgskriterien festlegen.
+2. Die KI soll Quellen, Alternativen und Unsicherheiten offenlegen. Fehlen Regeln, Zugriff oder Befugnis, die betroffene Handlung stoppen.
+3. Befugte Menschen prüfen die Belege und entscheiden. Die konkrete Entscheidung bei Bedarf dokumentieren.
+4. Beobachtete Ergebnisse mit den anfänglichen Kriterien vergleichen, Schäden und Grenzen benennen und den Ansatz bei Bedarf ändern.
 
-NextHuman ist ein eigenständiger Arbeitsbereich für menschenzentrierte KI-Architektur und Bewertung, getrennt von der anbieterneutralen technischen Infrastruktur von NextAI. Würde, Selbstbestimmung, Rechte, Barrierefreiheit, belegter menschlicher Nutzen, Schäden, Unsicherheit und qualifizierte menschliche Prüfung stehen im Mittelpunkt. NextHumanAI bleibt die spezialisierte Forschung zur Nutzenbewertung; die genaue Beziehung bedarf der Prüfung. Die Einrichtung autorisiert weder Modelle noch Dienste, Implementierung, Bereitstellung oder folgenreiche automatisierte Entscheidungen.
+![Beziehungen von NextHuman innerhalb von NextLife](assets/module-relationships.de.svg)
 
-- **Eigenständiges Produkt-Repository:** [NextHuman](https://github.com/human-centered-computing/nexthuman)
-- [Planung und Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHuman)
-- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHumanAI)
-- [NextAI](https://github.com/human-centered-computing/nextai)
-- [NextCouncil](https://github.com/human-centered-computing/nextcouncil)
+*Entwurfs- und Bewertungsrahmen. Kein Nachweis einer laufenden Integration oder Automatisierung.*
 
-Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
+## Wer übernimmt welche Aufgabe?
 
-## Rolle in NextLife
+- [NextHumanAI](https://github.com/human-centered-computing/nexthumanai#readme) · Anbieterunabhängige Arbeitsanweisungen. Ordnet Belege, weist auf Lücken und Einwände hin und entscheidet nicht. Der verlinkte Leitfaden ist englisch.
+- [NextAI](https://github.com/human-centered-computing/nextai/blob/main/README.de.md) · Optionale technische KI-Infrastruktur, keine Kriterien- oder Entscheidungsebene.
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) · Dokumentiert ethische Regeln und Schutzmaßnahmen.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.de.md) · Befugte Menschen prüfen und entscheiden im Rahmen ihres Mandats.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.de.md) · Dokumentiert die autorisierte Entscheidung, trifft sie aber nicht.
+- [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.de.md) · Offener Raum, um Kriterien zu diskutieren, zu prüfen und zu verbessern.
 
-![Rahmen für Zusammenarbeit und Bewertung. Wie messen wir den Nutzen für Menschen?](assets/module-relationships.de.svg)
-
-*Vorgesehene Beziehungen · Kein Nachweis einer laufenden Integration.*
-
-## Verwandte Arbeiten · NextHuman / NextHumanAI / NextAI
-
-NextHuman beschreibt die Zusammenarbeit von Mensch und KI und die Bewertung tatsächlicher Auswirkungen auf Menschen.
-
-[Analyse](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.de.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.de.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.de.md) · [NextAgora: Kriterien für die Zusammenarbeit](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.de.md)
+[NextRoadmap-Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextHuman) · [Framework-Spezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextHuman/README.de.md)

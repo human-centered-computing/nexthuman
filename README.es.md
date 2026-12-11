@@ -16,7 +16,7 @@ Define la colaboración entre las personas y la IA y los criterios para evaluarl
 
 ## Módulos relacionados
 
-- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.es.md) · Asistencia especializada que se apoya en NextAI; organiza las evidencias y señala lagunas o contradicciones. No toma decisiones.
+- [NextHumanAI](https://github.com/human-centered-computing/nexthumanai#readme) · Instrucciones de trabajo independientes del proveedor. Organiza evidencias, señala lagunas o contradicciones y no toma decisiones. La guía está en inglés.
 - [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.es.md) · Las personas autorizadas establecen las normas éticas y deciden sobre la aprobación de proyectos dentro de su mandato; NextApproval registra las decisiones.
 - [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.es.md) · Documenta las normas éticas y las salvaguardas establecidas por las personas autorizadas.
 - [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/README.es.md) · Espacio abierto para debatir, poner a prueba y mejorar ideas antes de planificar.
@@ -27,4 +27,4 @@ Define la colaboración entre las personas y la IA y los criterios para evaluarl
 
 NextHuman define cómo colaboran las personas y la IA y cómo se evalúan los resultados reales para las personas.
 
-[Análisis](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.es.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.es.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.es.md) · [Next Agora: Criterios de colaboración](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.es.md)
+[Análisis](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/ANALYSIS.es.md) · [NextHumanAI](https://github.com/human-centered-computing/nexthumanai#readme) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.es.md) · [Next Agora: Criterios de colaboración](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.es.md)
