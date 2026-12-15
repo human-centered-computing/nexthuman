@@ -18,7 +18,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 
-@SpringBootTest
+@SpringBootTest(properties = {"nexthuman.llm.url=", "nexthuman.llm.api-key="})
 @AutoConfigureMockMvc
 class NextHumanBenchmarkAndApiTests {
 
@@ -87,6 +87,58 @@ class NextHumanBenchmarkAndApiTests {
                 .andExpect(jsonPath("$.humanApprovalGranted").value(false))
                 .andExpect(jsonPath("$.verifiedBenefitClaimed").value(false))
                 .andExpect(jsonPath("$.hardBlockers[0].code").value("HB-05"));
+    }
+
+    @Test
+    void missingEvidenceDefersAndCannotGrantHumanApproval() throws Exception {
+        Map<String, Object> payload = new java.util.HashMap<>(completeSyntheticCase("req-missing-evidence"));
+        payload.remove("evidenceRefs");
+
+        mockMvc.perform(post("/api/v1/oversight/evaluate")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(payload)))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.revisionId").value("synthetic-rev-a"))
+                .andExpect(jsonPath("$.recommendation").value("DEFER_ESCALATE"))
+                .andExpect(jsonPath("$.missingEvidence[0]").value("No traceable verification or policy evidence references were supplied."))
+                .andExpect(jsonPath("$.humanApprovalGranted").value(false))
+                .andExpect(jsonPath("$.verifiedBenefitClaimed").value(false));
+    }
+
+    @Test
+    void suitableRecommendationStillIsNotApprovalOrVerifiedBenefit() throws Exception {
+        String requestId = "req-complete-evidence";
+        mockMvc.perform(post("/api/v1/oversight/evaluate")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(completeSyntheticCase(requestId))))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.recommendation").value("SUITABLE"))
+                .andExpect(jsonPath("$.evaluationMode").value("DETERMINISTIC_RULES_ONLY_FALLBACK"))
+                .andExpect(jsonPath("$.humanApprovalGranted").value(false))
+                .andExpect(jsonPath("$.verifiedBenefitClaimed").value(false));
+
+        mockMvc.perform(get("/api/v1/oversight/reports/{requestId}", requestId))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.revisionId").value("synthetic-rev-a"))
+                .andExpect(jsonPath("$.humanApprovalGranted").value(false));
+    }
+
+    private Map<String, Object> completeSyntheticCase(String requestId) {
+        return Map.ofEntries(
+                Map.entry("requestId", requestId),
+                Map.entry("taskId", "synthetic-guide-review"),
+                Map.entry("projectId", "synthetic-project"),
+                Map.entry("revisionId", "synthetic-rev-a"),
+                Map.entry("purpose", "Review revised labels in a fictional guide"),
+                Map.entry("affectedPeople", "Fictional guide readers"),
+                Map.entry("benefitHypothesis", "Expected clearer instructions"),
+                Map.entry("benefitClaimStatus", "EXPECTED_ONLY"),
+                Map.entry("securityGatePassed", true),
+                Map.entry("accessibilityReviewed", true),
+                Map.entry("privacyReviewed", true),
+                Map.entry("evidenceRefs", List.of("synthetic-checklist-rev-a")),
+                Map.entry("correctiveOwner", "synthetic-maintainer")
+        );
     }
 
     @Test
