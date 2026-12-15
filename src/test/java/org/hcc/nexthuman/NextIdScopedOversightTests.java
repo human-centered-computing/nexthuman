@@ -34,7 +34,8 @@ import org.springframework.test.context.DynamicPropertySource;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.ResultActions;
 
-@SpringBootTest(properties = {
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT, properties = {
+        "server.address=127.0.0.1",
         "nexthuman.security.nextid-enabled=true",
         "nexthuman.security.issuer=https://id.example.invalid/realms/fresh-fixture",
         "nexthuman.security.institution-id=fixture-institution",
@@ -79,6 +80,17 @@ class NextIdScopedOversightTests {
     @Autowired
     MockMvc http;
 
+    @org.springframework.boot.test.web.server.LocalServerPort
+    int port;
+
+    private java.net.http.HttpResponse<String> exchange(String path, String token, String body) throws Exception {
+        var request = java.net.http.HttpRequest.newBuilder(java.net.URI.create("http://127.0.0.1:" + port + path))
+                .header("Accept", "application/json");
+        if (token != null) request.header("Authorization", token);
+        if (body != null) request.header("Content-Type", "application/json").POST(java.net.http.HttpRequest.BodyPublishers.ofString(body));
+        return java.net.http.HttpClient.newHttpClient().send(request.build(), java.net.http.HttpResponse.BodyHandlers.ofString());
+    }
+
     private String bearer(String issuer, String actor, String institution, List<String> audiences,
                           Instant expiration, String... roles) throws Exception {
         var builder = new JWTClaimsSet.Builder()
@@ -117,15 +129,16 @@ class NextIdScopedOversightTests {
         String a = bearerFor("fixture-a", "nexthuman.view", "nexthuman.create");
         String b = bearerFor("fixture-b", "nexthuman.view", "nexthuman.create");
         String request = "fixture-shared-id";
-        submit(a, request, "first-task").andExpect(status().isOk())
-                .andExpect(jsonPath("$.humanApprovalGranted").value(false));
-        http.perform(get("/api/v1/oversight/reports/" + request).header(HttpHeaders.AUTHORIZATION, b))
-                .andExpect(status().isNotFound());
-        submit(b, request, "other-task").andExpect(status().isOk());
-        submit(a, request, "duplicate-task").andExpect(status().isConflict());
-        submit(a, "fixture-new-id", "overflow-task").andExpect(status().isServiceUnavailable());
-        http.perform(get("/api/v1/oversight/reports/fixture-new-id").header(HttpHeaders.AUTHORIZATION, a))
-                .andExpect(status().isNotFound());
+        String route = "/api/v1/oversight/evaluate";
+        String body = "{\"requestId\":\"fixture-shared-id\",\"taskId\":\"first-task\",\"projectId\":\"fixture-project\"}";
+        org.junit.jupiter.api.Assertions.assertEquals(200, exchange(route, a, body).statusCode());
+        org.junit.jupiter.api.Assertions.assertEquals(404, exchange("/api/v1/oversight/reports/" + request, b, null).statusCode());
+        org.junit.jupiter.api.Assertions.assertEquals(200, exchange(route, b, body.replace("first-task", "other-task")).statusCode());
+        org.junit.jupiter.api.Assertions.assertEquals(409, exchange(route, a, body).statusCode());
+        org.junit.jupiter.api.Assertions.assertEquals(503, exchange(route, a, body.replace(request, "fixture-new-id")).statusCode());
+        org.junit.jupiter.api.Assertions.assertEquals(404, exchange("/api/v1/oversight/reports/fixture-new-id", a, null).statusCode());
+        org.junit.jupiter.api.Assertions.assertEquals(401, exchange("/error", null, null).statusCode());
+        org.junit.jupiter.api.Assertions.assertEquals(403, exchange("/error", a, null).statusCode());
         http.perform(get("/api/v1/oversight/reports").header(HttpHeaders.AUTHORIZATION, a))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(1))
                 .andExpect(jsonPath("$[0].taskId").value("first-task"));

@@ -14,8 +14,10 @@ import org.hcc.nexthuman.model.OversightContracts.OversightReport;
 import org.hcc.nexthuman.model.OversightContracts.OversightRequest;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.oauth2.jwt.Jwt;
+import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -37,6 +39,12 @@ public class OversightController {
     private final Map<ReportKey, OversightReport> recentReports = new ConcurrentHashMap<>();
     private record Owner(String institution, String subject) {}
     private record ReportKey(Owner owner, String requestId) {}
+
+    @ExceptionHandler(ResponseStatusException.class)
+    ResponseEntity<Void> applicationError(ResponseStatusException error) {
+        // Write the controller's status directly without invoking the restricted /error route.
+        return ResponseEntity.status(error.getStatusCode()).headers(error.getHeaders()).build();
+    }
 
     private Owner owner(Jwt jwt) {
         if (!nextIdEnabled) {
